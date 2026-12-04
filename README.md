@@ -32,8 +32,9 @@ A high-quality Model Context Protocol (MCP) server that connects AI assistants t
    - Visit https://app.amazingmarvin.com/pre?api=
    - Copy your `API_TOKEN`
 
-2. **Connect via Smithery**
-   - Visit: https://smithery.ai/server/amazing-marvin-mcp
+2. **Connect via Hosted Remote MCP (or Local Install)**
+   - *(Note: `https://smithery.ai/server/amazing-marvin-mcp` now returns HTTP 404 following Smithery's proxy shutdown.)*
+   - Free hosted remote Streamable HTTP endpoint: [Universal MCP for Amazing Marvin](https://universalmcp.app/mcp/amazing-marvin) (`https://api.universalmcp.app/mcp/amazing-marvin`)
    - Click "Connect"
    - Paste your API token when prompted
    - Use in Claude Desktop or other MCP clients
